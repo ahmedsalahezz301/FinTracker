@@ -1,0 +1,5 @@
+{
+  "name": "FinTrack Expense Tracker",
+  "description": "A modern, responsive web application to track your income and expenses, view your balance, and analyze spending.",
+  "requestFramePermissions": []
+}
